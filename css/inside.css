@@ -1,0 +1,83 @@
+/* inside: a cosy living room with a handwritten letter */
+.inside{position:absolute;inset:0;border-radius:14px;overflow:hidden;background:#2a0b12;color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.5);transition:box-shadow .8s}
+.inside::after{content:"";position:absolute;inset:7px;border:1.5px solid rgba(246,196,83,.55);border-radius:9px;pointer-events:none;z-index:7}
+.room{position:absolute;inset:0;width:100%;height:100%;display:block}
+#roomBg{will-change:transform;pointer-events:none}
+.hint{position:absolute;left:16px;top:16px;z-index:3;margin:0;white-space:nowrap;padding:6px 14px;border-radius:999px;background:rgba(24,8,12,.78);color:#ffe9b8;font-weight:800;font-size:clamp(12px,calc(var(--w) * .034),14px);pointer-events:none;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.page{position:absolute;left:6%;right:6%;top:4.5%;bottom:4.5%;z-index:4;border-radius:6px;padding:9% 8% 66px;color:#1d2b64;overflow:hidden;cursor:pointer;
+  background:radial-gradient(120% 80% at 28% 18%,#fffdf7,#f9f1dd 62%,#efe0bd);box-shadow:0 1px 0 #e3d1a8,0 3px 0 #f6ecd3,0 18px 40px rgba(0,0,0,.5);transform:rotate(-.7deg);transition:transform .9s cubic-bezier(.6,0,.3,1)}
+.page::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(140,110,50,.035) 0 1px,transparent 1px 3px),radial-gradient(140% 100% at 50% 50%,transparent 60%,rgba(150,110,40,.18))}
+.page.away{transform:translateY(115%) rotate(7deg)}
+.reveal .page{animation:fadein .9s .25s both}
+@keyframes fadein{from{opacity:0}}
+.pc{position:relative;height:100%;overflow:hidden}
+.dear{margin:0 0 .2em;font:calc(var(--w) * .1)/1.15 "Great Vibes",cursive;color:#9b1230}
+.msg{margin:0;font:500 var(--hs,20px)/1.55 "Dancing Script",cursive;text-shadow:0 0 .5px rgba(29,43,100,.6)}
+.sign{margin:.45em 0 0;text-align:right;font:calc(var(--w) * .088)/1.15 "Great Vibes",cursive;color:#9b1230}
+.wd{display:inline-block;white-space:nowrap}
+.ch{display:inline-block;clip-path:inset(-45% 100% -45% 0);transition:clip-path .12s linear}
+.ch.on{clip-path:inset(-45% -40% -45% -40%)}
+.pen{position:absolute;left:0;top:0;width:44px;height:44px;pointer-events:none;opacity:0;z-index:2;transition:transform .09s linear,opacity .4s;filter:drop-shadow(3px 5px 3px rgba(0,0,0,.28))}
+.pen.on{opacity:1}
+.phol{position:absolute;right:5px;top:4px;width:22%;pointer-events:none}
+.go{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);white-space:nowrap;animation:rise .6s both;color:#fff;background:var(--red);border-color:var(--red)}
+.readb{position:absolute;right:16px;bottom:16px;white-space:nowrap;animation:rise .6s both;min-height:40px;padding:0 14px;font-size:14px;z-index:3;background:rgba(253,248,236,.96);color:#9b1230;border-color:var(--gold);box-shadow:0 6px 16px rgba(0,0,0,.4)}
+.readb:hover{background:#fff}
+[data-egg]{cursor:pointer}
+[data-egg]:focus{outline:none}
+[data-egg]:focus-visible{filter:drop-shadow(0 0 3px #ffd76a) drop-shadow(0 0 2px #ffd76a)}
+.flm{transform-box:fill-box;transform-origin:50% 100%;animation:flk .5s ease-in-out infinite alternate}
+@keyframes flk{from{transform:scale(.92,.86) skewX(3deg)}to{transform:scale(1.04,1.08) skewX(-4deg)}}
+.fg{transform-box:fill-box;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.flare .fg{transform:scale(1.2,1.55)}
+.glowf{animation:glowf 2.6s ease-in-out infinite}
+@keyframes glowf{30%{opacity:.7}55%{opacity:1}75%{opacity:.82}}
+.flare .glowf{animation-duration:.4s}
+.emb{animation:twk 1.6s ease-in-out infinite}
+.bl{fill:#fff1c2}
+.bh{fill:url(#rBhW);animation:tw2 2.4s ease-in-out infinite}
+@keyframes tw2{50%{opacity:.35}}
+.party .bh{animation-duration:.8s}
+.party .bl.c0{fill:#ff6b85}.party .bl.c1{fill:#ffe066}.party .bl.c2{fill:#8fd8ff}.party .bl.c3{fill:#9cff8a}.party .bl.c4{fill:#ffa94d}
+.party .bh.c0{fill:url(#rBh0)}.party .bh.c1{fill:url(#rBh1)}.party .bh.c2{fill:url(#rBh2)}.party .bh.c3{fill:url(#rBh3)}.party .bh.c4{fill:url(#rBh4)}
+.srays{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite;opacity:.45;transition:opacity .6s}
+.party .srays{opacity:1}
+.orn{transform-box:view-box}
+.orn.sw{animation:swing 1.8s ease-out}
+@keyframes swing{12%{transform:rotate(18deg)}32%{transform:rotate(-12deg)}52%{transform:rotate(7deg)}72%{transform:rotate(-3deg)}}
+.ws{animation:wsn linear infinite}
+@keyframes wsn{to{transform:translateY(150px)}}
+.sleigh{transform:translate(-80px,40px)}
+.sleigh.fly{animation:sfly 5s ease-in-out both}
+@keyframes sfly{from{transform:translate(-40px,34px)}to{transform:translate(118px,-30px)}}
+.stk{transform-box:fill-box;transform-origin:50% 0}
+.stk.wig{animation:wig .8s ease-in-out}
+@keyframes wig{20%{transform:rotate(10deg)}45%{transform:rotate(-8deg)}70%{transform:rotate(4deg)}}
+.cane{transform-box:fill-box;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.wig .cane{transform:translateY(-9px) rotate(-12deg)}
+.tail{transform-box:fill-box;transform-origin:0 30%;animation:tail 5s ease-in-out infinite}
+@keyframes tail{50%{transform:rotate(-4deg)}}
+.awake .tail{animation:tailq .35s ease-in-out 6}
+@keyframes tailq{50%{transform:rotate(-14deg)}}
+.chead{transform-box:fill-box;transform-origin:30% 90%;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.awake .chead{transform:translate(1px,-7px) rotate(-10deg)}
+.eyeo{opacity:0}.awake .eyeo{opacity:1}.awake .eyec{opacity:0}
+.zz{transform-box:fill-box;transform-origin:center;opacity:0;animation:zz 3.4s ease-in infinite}
+@keyframes zz{0%{transform:translate(0,0) scale(.5);opacity:0}20%{opacity:.85}100%{transform:translate(9px,-24px) scale(1.25);opacity:0}}
+.awake .zz{visibility:hidden}
+.gft .lid{transform-box:fill-box;transform-origin:center;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+.gft.open .lid{transform:translate(-14px,-38px) rotate(-24deg)}
+.gft:not(.open) .gb{transform-box:fill-box;transform-origin:50% 100%;animation:nudge 6s ease-in-out infinite}
+@keyframes nudge{0%,88%,100%{transform:none}91%{transform:rotate(-3deg)}94%{transform:rotate(3deg)}97%{transform:rotate(-1.5deg)}}
+.beam{opacity:0;transition:opacity .6s;pointer-events:none}
+.gft.open .beam{opacity:1}
+.ck{transform-box:fill-box;transform-origin:center;transition:transform .3s,opacity .3s}
+.ck.gone{transform:scale(.2);opacity:0}
+.cfl{transform-box:fill-box;transform-origin:50% 100%;animation:flk .32s ease-in-out infinite alternate}
+.note{position:absolute;left:8%;right:8%;top:24%;background:#fffaf0;border:2px solid var(--red);border-radius:12px;padding:18px 18px 14px;box-shadow:0 18px 40px rgba(0,0,0,.4);text-align:center;z-index:5;animation:arrive .35s ease both}
+.note h3{margin:0 0 6px;font:calc(var(--w) * .085)/1.1 "Great Vibes",cursive;color:var(--red)}
+.note p{margin:0 0 12px;font:500 19px/1.45 "Dancing Script",cursive;color:#1d2b64}
+.note .btn,.done .btn{color:#fff;background:var(--red);border-color:var(--red)}
+.done{position:absolute;inset:0;display:grid;place-items:center;text-align:center;background:rgba(255,250,240,.93);z-index:6;padding:24px;border-radius:14px;animation:arrive .6s ease both}
+.done h2{margin:0;font:calc(var(--w) * .13)/1.05 "Great Vibes",cursive;color:var(--red)}
+.done p{margin:10px 0 16px;font:500 19px/1.45 "Dancing Script",cursive;color:#1d2b64}

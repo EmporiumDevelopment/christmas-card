@@ -1,0 +1,9 @@
+/* Santa */
+.santa{position:fixed;left:0;top:0;z-index:5;pointer-events:none;will-change:transform}
+.santa svg{display:block;width:100%;height:auto;overflow:visible}
+.gal{transform-box:fill-box;transform-origin:50% 0;animation:gal .38s ease-in-out infinite alternate}
+.gal.b{animation-delay:-.19s}
+@keyframes gal{from{transform:skewX(22deg)}to{transform:skewX(-22deg)}}
+.bubble{position:absolute;left:18%;bottom:100%;margin-bottom:4px;padding:6px 14px;border-radius:16px;background:#fff;color:var(--red);font:calc(var(--w) * .075)/1.1 "Great Vibes",cursive;white-space:nowrap;box-shadow:0 6px 16px rgba(0,0,0,.3);opacity:0;transform:scale(.6);transition:opacity .3s,transform .3s cubic-bezier(.3,1.6,.5,1)}
+.bubble.on{opacity:1;transform:scale(1)}
+#rope{position:fixed;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
